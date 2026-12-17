@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мої побажання на 2027 рік</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #190b36;
+      color: #ffffff;
+      font-family: "Courier New", Courier, monospace;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      color: #f388c2;
+      font-size: 26px;
+      line-height: 1.3;
+      text-align: left;
+      width: 100%;
+      margin-bottom: 24px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      width: 100%;
+    }
+
+    .card {
+      background-color: #341f60;
+      border: 2.5px solid #ffffff;
+      border-radius: 16px;
+      padding: 22px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 150px;
+    }
+
+    .card.full-width {
+      grid-column: span 2;
+      min-height: 135px;
+    }
+
+    .emoji {
+      font-size: 46px;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+
+    .label {
+      font-size: 15px;
+      line-height: 1.35;
+      color: #f1eefc;
+      letter-spacing: 0.3px;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #b7a8db;
+      text-align: center;
+      letter-spacing: 0.4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Мої побажання на<br />2027 рік</h1>
+
+    <div class="grid">
+      <div class="card">
+        <div class="emoji">📝</div>
+        <div class="label">Здати НМТ</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🎓</div>
+        <div class="label">Поступити</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">✨</div>
+        <div class="label">Зробити<br />пірсинг</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🎨</div>
+        <div class="label">Пофарбувати<br />волосся</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">💸</div>
+        <div class="label">Заробити<br />гроші</div>
+      </div>
+
+      <div class="card">
+        <div class="emoji">📖</div>
+        <div class="label">Прочитати<br />книгу</div>
+      </div>
+
+      <div class="card full-width">
+        <div class="emoji">💻</div>
+        <div class="label">Купити комп’ютер</div>
+      </div>
+    </div>
+
+    <footer>Козаченко Софія</footer>
+  </div>
+</body>
+</html>
